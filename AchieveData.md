@@ -5,7 +5,7 @@
     "name": "ひとりたび",
     "info": "（デフォルト）",
     "flagType": [
-      -1
+      "DEFAULT"
     ],
     "flagValue": [
       0
@@ -19,7 +19,7 @@
     "name": "きままな旅行者",
     "info": "旅に合計10回出発",
     "flagType": [
-      0
+      "GOTRAVEL"
     ],
     "flagValue": [
       10
@@ -33,7 +33,7 @@
     "name": "さすらいの旅人",
     "info": "旅に合計25回出発",
     "flagType": [
-      0
+      "GOTRAVEL"
     ],
     "flagValue": [
       25
@@ -47,7 +47,7 @@
     "name": "はてなき冒険家",
     "info": "旅に合計50回出発",
     "flagType": [
-      0
+      "GOTRAVEL"
     ],
     "flagValue": [
       50
@@ -61,7 +61,7 @@
     "name": "めきき名人",
     "info": "めいぶつ食材系を全種登録",
     "flagType": [
-      11
+      "NORMALFOODS_NUM"
     ],
     "flagValue": [
       18
@@ -75,7 +75,7 @@
     "name": "おさんぽ日和",
     "info": "出発～帰宅迄が30分未満",
     "flagType": [
-      1
+      "TRAVEL_TIMEMIN"
     ],
     "flagValue": [
       1799
@@ -89,7 +89,7 @@
     "name": "かえらぬ旅路",
     "info": "出発～帰宅迄が1440分以上",
     "flagType": [
-      2
+      "TRAVEL_TIMEMAX"
     ],
     "flagValue": [
       84000
@@ -103,7 +103,7 @@
     "name": "かえるにみつ葉",
     "info": "みつ葉10万以上",
     "flagType": [
-      4
+      "CLOVER_NUM"
     ],
     "flagValue": [
       100000
@@ -117,7 +117,7 @@
     "name": "かみだのみ",
     "info": "ふくびきを20回以上引く",
     "flagType": [
-      5
+      "ROLL_NUM"
     ],
     "flagValue": [
       20
@@ -131,7 +131,7 @@
     "name": "お菓子なごはん",
     "info": "「金平糖」を4回連続でもたせて出発",
     "flagType": [
-      10
+      "CONPEITO_COMBOMAX"
     ],
     "flagValue": [
       4
@@ -145,7 +145,7 @@
     "name": "まんじゅう怖い",
     "info": "「温泉まんじゅう」を30個以上所持",
     "flagType": [
-      8
+      "MANJU_NUM"
     ],
     "flagValue": [
       30
@@ -159,11 +159,11 @@
     "name": "どさんこかえる",
     "info": "北海道の逸品?名物をコンプし、友達目的地を踏破する",
     "flagType": [
-      -200,
-      -201,
-      -100,
-      -100,
-      -100
+      "PKG_COLLECT",
+      "PKG_SPECIALTY",
+      "GOAL_ID",
+      "GOAL_ID",
+      "GOAL_ID"
     ],
     "flagValue": [
       1,
